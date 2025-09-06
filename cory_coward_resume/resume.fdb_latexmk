@@ -1,12 +1,12 @@
 # Fdb version 4
-["xdvipdfmx"] 1747004486.25514 "resume.xdv" "resume.pdf" "resume" 1747004486.59923 0
-  "resume.xdv" 1747004486.12568 68372 65db7bd0c2b6b818f39210f74d759a5e "xelatex"
+["xdvipdfmx"] 1754954456.04941 "resume.xdv" "resume.pdf" "resume" 1754954456.27714 0
+  "resume.xdv" 1754954455.98442 74884 686a86f197ec1d4f0b5e2789b7f6a395 "xelatex"
   (generated)
   "resume.pdf"
   (rewritten before read)
-["xelatex"] 1747004484.01233 "/home/cory/resumes/resume/cory_coward_resume/resume.tex" "resume.xdv" "resume" 1747004486.59549 0
+["xelatex"] 1754954454.86287 "/home/cory/resumes/resume/cory_coward_resume/resume.tex" "resume.xdv" "resume" 1754954456.27511 0
   "/etc/texmf/web2c/texmf.cnf" 1746674615.99824 475 c0e671620eb5563b2130f56340a5fde8 ""
-  "/home/cory/resumes/resume/cory_coward_resume/resume.tex" 1747004483.74366 3348 a2b298ecbe14defb7b23a2f22fd7eb75 ""
+  "/home/cory/resumes/resume/cory_coward_resume/resume.tex" 1754954394.16999 3367 dacee15553568d9e6a8f941e8022856e ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/adobe/zapfding/pzdr.tfm" 1136768653 1528 f853c4d1b4e0550255e02831fdc8496f ""
   "/usr/share/texlive/texmf-dist/tex/generic/atbegshi/atbegshi.sty" 1575674566 24708 5584a51a7101caf7e6bbf1fc27d8f7b1 ""
@@ -162,14 +162,14 @@
   "/usr/share/texlive/texmf-dist/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/web2c/xetex/xelatex.fmt" 1746674770 10841736 fa1fd5e3b635852f585cd032b2a8ab62 ""
-  "awesome-cv.cls" 1747004369.69595 30048 b3703ec3000b9b3e63fb90eaeaf51199 ""
-  "resume.aux" 1747004486.12368 167 d81b28ca1294ee2a5bf495f94c72e74c "xelatex"
-  "resume.tex" 1747004483.74366 3348 a2b298ecbe14defb7b23a2f22fd7eb75 ""
-  "resume/competencies.tex" 1747003643.94856 1227 3a2c999aea064d2e70383259d473d9ad ""
-  "resume/education.tex" 1746942705.79053 719 124d815612aa47257bbb8cd3ae089c38 ""
-  "resume/experience.tex" 1746998623.36482 5989 1833491a629f6515b9f96677930cf600 ""
-  "resume/skills.tex" 1746941836.45381 776 e2c11f425d6e0d66956f4bb4eb538517 ""
-  "resume/summary.tex" 1746933108.80105 1050 e6dce8bac21fac2dde45f7c133b30fb5 ""
+  "awesome-cv.cls" 1747020881.25571 30049 f2a438f7bcb8b9760570791ee44abfdb ""
+  "resume.aux" 1754954455.98342 167 d81b28ca1294ee2a5bf495f94c72e74c "xelatex"
+  "resume.tex" 1754954394.16999 3367 dacee15553568d9e6a8f941e8022856e ""
+  "resume/competencies.tex" 1754878006.18657 1338 811eb33161bcf77e55b20c9de75446ad ""
+  "resume/education.tex" 1750691915.91399 815 c0c6f732b5c622d3d883278d315ffa83 ""
+  "resume/experience.tex" 1754922776.74287 6167 d3d16e9413965200e763f95f94080d5f ""
+  "resume/skills.tex" 1754954454.67541 1065 3eb7bf67068ff9302710183e9ea5d0ca ""
+  "resume/summary.tex" 1754877633.22351 1134 e94f388373316391542241a00efaa779 ""
   (generated)
   "resume.aux"
   "resume.log"
